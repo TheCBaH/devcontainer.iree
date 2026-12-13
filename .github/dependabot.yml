@@ -14,3 +14,8 @@ updates:
    directory: "/"
    schedule:
      interval: weekly
+   # A commit tagged vX.Y.Z outranks every untagged one, so the pin
+   # would only move from release to release.
+   ignore:
+     - dependency-name: "iree"
+       versions: [">= 1.0.0"]
